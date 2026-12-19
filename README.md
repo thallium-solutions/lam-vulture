@@ -12,8 +12,7 @@ formerly supplied by Lammergeier's `lamserver` standard-library module.
 
 ## Requirements
 
-- `lamc` 4.2 or newer (`>=4.2, <5`): handlers use the native `html` / `xml`
-  types, and a `Problem` subclass passed as a `Problem` keeps its `__json__`.
+- `lamc` 5.0 or newer (`>=5.0, <6`).
 - A Go toolchain available to `lamc`.
 
 ## Installation
@@ -27,7 +26,7 @@ lamc install https://github.com/thallium-solutions/lam-vulture.git
 Install the registry release:
 
 ```bash
-lamc install @lam/vulture@3.7.2
+lamc install @lam/vulture@3.8.0
 ```
 
 Install a local checkout during development:
@@ -834,7 +833,7 @@ as JSON as before (a problem document with `useProblemDetails`).
 python3 tests/run_tests.py --verbose
 ```
 
-The runner requires `lamc >= 4.2.0`, stages this checkout as
+The runner requires `lamc >= 5.0.0`, stages this checkout as
 `extlibs/@lam/vulture` in an isolated temporary directory, compiles without the
 compiler cache, runs every migrated central end-to-end server test, and compares
 stdout against the original exact `# expect:` output. Tests for the standard
